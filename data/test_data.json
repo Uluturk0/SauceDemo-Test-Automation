@@ -1,0 +1,24 @@
+{
+  "urls": {
+    "base": "https://www.saucedemo.com/",
+    "inventory": "https://www.saucedemo.com/inventory.html"
+  },
+  "users": {
+    "standard": "standard_user",
+    "locked": "locked_out_user",
+    "password": "secret_sauce"
+  },
+  "products": {
+    "backpack": "Sauce Labs Backpack",
+    "bike_light": "Sauce Labs Bike Light"
+  },
+  "checkout": {
+    "firstname": "David",
+    "lastname": "Beckham",
+    "zip": "12345"
+  },
+  "messages": {
+    "login_error": "Epic sadface: Username and password do not match any user in this service",
+    "checkout_error": "Error: Postal Code is required"
+  }
+}
